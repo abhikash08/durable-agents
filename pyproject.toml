@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "durable-agents"
 version = "0.1.0"
 description = "A crash-safe runtime for LLM agents: event-sourced replay, fenced leases and idempotent side effects."
+readme = "README.md"
 requires-python = ">=3.11"
 
 [project.optional-dependencies]
