@@ -12,6 +12,9 @@ requires-python = ">=3.11"
 claude = ["anthropic>=2.25"]
 dev = ["anthropic>=2.25", "pytest>=9", "ruff>=0.17"]
 
+[project.scripts]
+durable = "durable.cli:main"
+
 [tool.setuptools]
 packages = ["durable"]
 
